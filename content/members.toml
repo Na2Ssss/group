@@ -42,6 +42,11 @@ email = "jky25@mails.tsinghua.edu.cn"
 year = "2025"
 interests = ["Embodied AI", "Vision-Language-Action Models"]
 
+[[groups.members]]
+name = "Zhijian Fang"
+role = "PhD Student"
+year = "2027"
+
 # ── Master Students ──────────────────────────────────────
 [[groups]]
 category = "master"
@@ -87,12 +92,10 @@ role = "Master Student"
 year = "2026"
 # interests = ["Embodied AI", "Vision-Language-Action Models"]
 
-
-
-
-
-
-
+[[groups.members]]
+name = "Haoran Ding"
+role = "Master Student"
+year = "2027"
 
 # ── Alumni ───────────────────────────────────────────────
 [[groups]]

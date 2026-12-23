@@ -42,6 +42,11 @@ email = "jky25@mails.tsinghua.edu.cn"
 year = "2025级"
 interests = ["具身智能", "视觉-语言-动作模型"]
 
+[[groups.members]]
+name = "方智鉴"
+role = "博士生"
+year = "2027级"
+
 # ── 硕士生 ───────────────────────────────────────────────
 [[groups]]
 category = "master"
@@ -87,12 +92,10 @@ role = "硕士生"
 year = "2026级"
 # interests = ["具身智能", "视觉-语言-动作模型"]
 
-
-
-
-
-
-
+[[groups.members]]
+name = "丁浩然"
+role = "硕士生"
+year = "2027级"
 
 # ── 毕业生 ───────────────────────────────────────────────
 [[groups]]
